@@ -1,0 +1,35 @@
+name: 使用问题 / Bug report
+description: 报告平台、版本、受阻模块和不含隐私的错误摘要
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先保留恢复副本，不要重复执行旧清理计划。
+        不要上传 token、账号凭据、Cookie、数据库或完整配置/计划/回执。路径请隐藏用户名，截图请遮住个人信息。
+  - type: input
+    id: system
+    attributes:
+      label: 系统和 Python 版本
+      placeholder: "例如 Windows 11 / Python 3.13，或 macOS / Python 3.10"
+    validations:
+      required: true
+  - type: input
+    id: skill_version
+    attributes:
+      label: 技能版本和使用工具
+      description: 运行 --version；注明 Codex、其他本机 Agent 或手动终端
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 操作、受阻模块和错误摘要
+      description: 说明 audit/apply/restore/浏览器哪个环节，预期与实际结果；仅贴不含敏感内容的状态/摘要
+    validations:
+      required: true
+  - type: textarea
+    id: recovery
+    attributes:
+      label: 当前恢复状态
+      description: 说明是否部分执行、恢复副本是否保留；无需贴精确私人路径或上传回执
